@@ -1,0 +1,1 @@
+declare module '*.css'; // Для CSS-файлов
